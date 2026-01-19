@@ -324,6 +324,71 @@
   letter-spacing: -0.32px;
 }
 
+/* Users Section */
+.usersSection {
+  width: 100%;
+}
+
+.usersTitle {
+  color: #545F71;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 36px;
+  letter-spacing: -0.56px;
+  margin: 0 0 24px 0;
+}
+
+.statusBadge {
+  display: inline-flex;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 18px;
+  letter-spacing: -0.28px;
+  width: fit-content;
+}
+
+.statusActive {
+  background: #D1FAE5;
+  color: #065F46;
+}
+
+.statusInactive {
+  background: #FEE2E2;
+  color: #991B1B;
+}
+
+/* Empty Section */
+.emptySection {
+  width: 100%;
+  padding: 40px;
+  background: #FFF;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.sectionTitle {
+  color: #545F71;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 36px;
+  letter-spacing: -0.56px;
+  margin: 0 0 16px 0;
+}
+
+.emptyMessage {
+  color: #9BA5B7;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22px;
+  letter-spacing: -0.32px;
+  margin: 0;
+}
+
 /* Responsive adjustments */
 @media (max-width: 1280px) {
   .mainContent {
